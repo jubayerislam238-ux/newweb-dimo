@@ -1,3 +1,3 @@
 # newweb-dimo
-my first repository
+my first repository.
 Author-Jubayer
